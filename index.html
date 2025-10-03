@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars Habitat Waste Recycler Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔴 Mars Trash Hack: Habitat Recycler Simulator</h1>
+        <p>Plan your long-duration Mars mission: Recycle waste into fuel and resources.</p>
+
+        <div class="input-card">
+            <label for="crew">Crew Size (3-8 Astronauts):</label>
+            <input type="number" id="crew" value="4" min="3" max="8">
+           
+            <label for="duration">Mission Duration (Days, 300-600):</label>
+            <input type="number" id="duration" value="500" min="300" max="600">
+           
+            <label for="recycler">Implement Pyrolysis Recycler (The Hack):</label>
+            <select id="recycler">
+                <option value="yes">Yes (Advanced Pyrolysis System)</option>
+                <option value="no">No (Standard Storage/Venting)</option>
+            </select>
+
+            <button onclick="simulateRecycling()">Simulate Sustainability</button>
+        </div>
+
+        <div class="output-card" id="output">
+            <h2>Sustainability Report:</h2>
+            <p id="water-saved">Water Recovered/Wasted: Awaiting Input...</p>
+            <p id="fuel-generated">Methane Fuel Generated: Awaiting Input...</p>
+            <p id="storage-volume">Waste Storage Volume Required: Awaiting Input...</p>
+            <div id="visualization" class="viz"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

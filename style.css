@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3b1919; /* Deep maroon/Mars soil */
+    color: #fce8d5; /* Pale sand/orange for text */
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.input-card, .output-card {
+    background-color: #592e2e; /* Darker red panel */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+button {
+    background-color: #cc5500; /* Deep Mars orange button */
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #a34400;
+}
+
+.viz {
+    min-height: 50px;
+    margin-top: 15px;
+    border: 1px solid #cc5500;
+    border-radius: 5px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 5px;
+    overflow: hidden; /* Ensure bars don't exceed container */
+}
